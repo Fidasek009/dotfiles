@@ -31,6 +31,7 @@ Update this file whenever a lasting system preference, config location, or manag
 - Treat `~/dotfiles/packages/*.txt` as generated inventories: install/remove packages first, then refresh them with `~/dotfiles/scripts/refresh-package-lists.sh`.
 - Do not inline long shell commands, scripts, or complex config logic into configs; create a purpose-specific script/config file. Avoid one-command wrapper files unless they replace repeated config noise or provide a clear interface.
 - Keep longer code in dedicated files rather than embedding it as strings in another language; only short one-line snippets are allowed.
+- Keep comments and documentation minimal: explain only what is not obvious from the code, and match existing formatting.
 
 ## Important Paths
 
@@ -46,5 +47,6 @@ Update this file whenever a lasting system preference, config location, or manag
 - Active shell config: `~/dotfiles/home/.config/fish/config.fish`
 - Dotfiles standard entrypoint: `~/dotfiles/install.sh`
 - Generated dotfiles package inventories: `~/dotfiles/packages/`; refresh them with `~/dotfiles/scripts/refresh-package-lists.sh`
+- Flatpak source exceptions: `~/dotfiles/packages/flatpak-sources.tsv` (hand-maintained)
 - External non-package-manager installs live in `~/dotfiles/scripts/install-external-tools.sh`
 - Flatpak app sandbox overrides live in `~/dotfiles/scripts/configure-flatpak-overrides.sh`

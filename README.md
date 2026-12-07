@@ -40,6 +40,8 @@ The install script installs packages from the tracked manifests. It uses `sudo` 
 
 If `paru` or `flatpak` is missing, install and configure that prerequisite, then rerun the script.
 
+Flatpak apps default to Flathub. Maintain exceptions in `packages/flatpak-sources.tsv` as `app-ID source`, where source is a configured user remote or an HTTPS `.flatpak`/`.flatpakref` URL. Bundle URLs pin fresh installs; changing them does not update installed apps.
+
 Flatpak sandbox exceptions are configured separately from the generated package inventory:
 
 ```sh
