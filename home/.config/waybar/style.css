@@ -22,7 +22,8 @@ window#waybar {
 #battery,
 #clock,
 #custom-media,
-#custom-codexbar {
+#custom-codexbar-codex,
+#custom-codexbar-claude {
     background: @surface0;
     padding: 0 10px;
     margin: 3px 0;
@@ -164,7 +165,8 @@ window#waybar.empty #window {
     padding: 0;
 }
 
-#custom-codexbar {
+#custom-codexbar-codex,
+#custom-codexbar-claude {
     border-radius: 16px;
     color: @text;
     margin-left: 8px;

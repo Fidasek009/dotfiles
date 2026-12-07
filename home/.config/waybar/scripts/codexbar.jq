@@ -21,11 +21,11 @@ def window_text:
 .[0].usage
 | [.primary + {label: "5h"}, .secondary + {label: "weekly"}]
 | map(select(.usedPercent | type == "number"))
-| if length == 0 then error("No Codex usage windows") else . end
+| if length == 0 then error("No \($name) usage windows") else . end
 | (map(.usedPercent | floor) | max) as $pct
 | {
-    text: ("  " + (map(window_text) | join("  "))),
-    tooltip: (map("Codex \(.label): \(.usedPercent | floor)%"
+    text: ("<span foreground=\"\($icon_color)\">\($icon)</span>  " + (map(window_text) | join("  "))),
+    tooltip: (map("\($name) \(.label): \(.usedPercent | floor)%"
         + (if .resetDescription then " — resets \(.resetDescription)" else "" end))
         | join("\n")),
     class: (if $pct >= 90 then "critical" elif $pct >= 70 then "warning" else "ok" end),

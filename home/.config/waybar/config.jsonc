@@ -6,7 +6,8 @@
 
     "modules-left": [
         "hyprland/workspaces",
-        "custom/codexbar"
+        "custom/codexbar-codex",
+        "custom/codexbar-claude"
     ],
     "modules-center": [
         "hyprland/window"
@@ -93,8 +94,19 @@
         "escape": true
     },
 
-    "custom/codexbar": {
-        "exec": "$HOME/.config/waybar/scripts/codexbar.sh",
+    "custom/codexbar-codex": {
+        "exec": "$HOME/.config/waybar/scripts/codexbar.sh codex",
+        "return-type": "json",
+        "format": "{}",
+        "interval": 30,
+        "signal": 8,
+        "tooltip": true,
+        "escape": false,
+        "max-length": 64
+    },
+
+    "custom/codexbar-claude": {
+        "exec": "$HOME/.config/waybar/scripts/codexbar.sh claude",
         "return-type": "json",
         "format": "{}",
         "interval": 30,
