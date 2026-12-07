@@ -3,4 +3,3 @@ com.discordapp.Discord
 com.github.tchx84.Flatseal
 com.spotify.Client
 org.mozilla.thunderbird
-rocks.spotifast.Spotifast
