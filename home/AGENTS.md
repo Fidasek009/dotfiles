@@ -23,6 +23,7 @@ Update this file whenever a lasting system preference, config location, or manag
 - Scripts should do their stated job directly, using `sudo` when expected, but stop with clear guidance for missing prerequisites or session-interrupting actions.
 - Prefer fail-fast commands over fallback-heavy wrappers unless graceful degradation is clearly needed.
 - Prefer dark UI themes.
+- Keep Bluetooth off by default; BlueZ uses `AutoEnable=false` in `/etc/bluetooth/main.conf`.
 - Use Zen as the default web browser (Flatpak `app.zen_browser.zen`).
 - Prefer standalone tools and avoid pulling in large non-Hyprland desktop ecosystem stacks unless they provide a clear functional benefit.
 - Keep the Czech keyboard layout as the typing default.
