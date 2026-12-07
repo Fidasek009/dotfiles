@@ -15,6 +15,18 @@ install_codex() {
 	curl -fsSL https://chatgpt.com/codex/install.sh | sh
 }
 
+install_claude() {
+	need curl
+	need bash
+
+	tmpdir=$(mktemp -d)
+	trap 'rm -rf "$tmpdir"' EXIT INT HUP TERM
+	curl -fsSL https://claude.ai/install.sh -o "$tmpdir/install.sh"
+	bash "$tmpdir/install.sh"
+	rm -rf "$tmpdir"
+	trap - EXIT INT HUP TERM
+}
+
 install_codexbar_cli() {
 	need curl
 	need tar
@@ -56,4 +68,5 @@ install_codexbar_cli() {
 }
 
 install_codex
+install_claude
 install_codexbar_cli
